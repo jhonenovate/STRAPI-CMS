@@ -1,0 +1,19 @@
+{
+  "kind": "singleType",
+  "collectionName": "login_types",
+  "info": {
+    "singularName": "login-type",
+    "pluralName": "login-types",
+    "displayName": "LoginType"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "loginComponent": {
+      "type": "component",
+      "repeatable": false,
+      "component": "auth.login-texts"
+    }
+  }
+}

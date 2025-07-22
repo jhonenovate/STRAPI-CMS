@@ -1,0 +1,109 @@
+{
+  "collectionName": "components_maps_map_components",
+  "info": {
+    "displayName": "MapComponent",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "titleWellList": {
+      "type": "string"
+    },
+    "btnExpandLabel": {
+      "type": "string"
+    },
+    "btnCollapseLabel": {
+      "type": "string"
+    },
+    "btnWellList": {
+      "type": "string"
+    },
+    "labelCircleIcon": {
+      "type": "string"
+    },
+    "labelPolygonIcon": {
+      "type": "string"
+    },
+    "labelDeleteIcon": {
+      "type": "string"
+    },
+    "labelMoveIcon": {
+      "type": "string"
+    },
+    "labelBubbleIcon": {
+      "type": "string"
+    },
+    "labelHeatIcon": {
+      "type": "string"
+    },
+    "labelTableFilter": {
+      "type": "string"
+    },
+    "labelSearchPlaceholder": {
+      "type": "string"
+    },
+    "btnClearFilter": {
+      "type": "string"
+    },
+    "circleIcon": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "polygonIcon": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "moveIcon": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "deleteIcon": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "bubblesIcon": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "heatIcon": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

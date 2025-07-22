@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "general_texts",
+  "info": {
+    "singularName": "general-text",
+    "pluralName": "general-texts",
+    "displayName": "GeneralTexts",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "loginComponent": {
+      "type": "component",
+      "repeatable": false,
+      "component": "auth.login-texts"
+    }
+  }
+}

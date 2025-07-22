@@ -1,0 +1,54 @@
+{
+  "collectionName": "components_auth_login_texts",
+  "info": {
+    "displayName": "LoginComponent",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "titleMain": {
+      "type": "string"
+    },
+    "titleSub": {
+      "type": "string"
+    },
+    "labelUsername": {
+      "type": "string"
+    },
+    "placeholderUsername": {
+      "type": "string"
+    },
+    "labelPassword": {
+      "type": "string"
+    },
+    "placeholderPassword": {
+      "type": "string"
+    },
+    "captchaError": {
+      "type": "string"
+    },
+    "submitButton": {
+      "type": "string"
+    },
+    "errorMessage1": {
+      "type": "string"
+    },
+    "errorMessage2": {
+      "type": "string"
+    },
+    "labelForgotPassword": {
+      "type": "string"
+    },
+    "mainLogo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

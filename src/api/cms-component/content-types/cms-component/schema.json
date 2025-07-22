@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "cms_components",
+  "info": {
+    "singularName": "cms-component",
+    "pluralName": "cms-components",
+    "displayName": "CmsComponent",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "loginComponent": {
+      "type": "component",
+      "repeatable": false,
+      "component": "auth.login-texts"
+    },
+    "mapComponent": {
+      "type": "component",
+      "repeatable": false,
+      "component": "maps.map-component"
+    }
+  }
+}

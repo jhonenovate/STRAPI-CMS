@@ -1,0 +1,19 @@
+{
+  "kind": "singleType",
+  "collectionName": "map_types",
+  "info": {
+    "singularName": "map-type",
+    "pluralName": "map-types",
+    "displayName": "MapType"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "mapComponent": {
+      "type": "component",
+      "repeatable": false,
+      "component": "maps.map-component"
+    }
+  }
+}

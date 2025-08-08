@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_maps_table_map_components",
+  "info": {
+    "displayName": "tableMapComponent"
+  },
+  "options": {},
+  "attributes": {
+    "labelSelectWell": {
+      "type": "string"
+    },
+    "labelAlarms": {
+      "type": "string"
+    },
+    "labelWellName": {
+      "type": "string"
+    },
+    "labelTypeProcess": {
+      "type": "string"
+    },
+    "labelFluidType": {
+      "type": "string"
+    },
+    "labelRegion": {
+      "type": "string"
+    },
+    "labelCounty": {
+      "type": "string"
+    },
+    "labelFiled": {
+      "type": "string"
+    },
+    "labelLatitude": {
+      "type": "string"
+    },
+    "labelLongitude": {
+      "type": "string"
+    },
+    "tooltipActiveAlerts": {
+      "type": "string"
+    },
+    "textLoadingData": {
+      "type": "string"
+    }
+  }
+}

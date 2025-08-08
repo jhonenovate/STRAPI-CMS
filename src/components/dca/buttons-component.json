@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_dca_buttons_components",
+  "info": {
+    "displayName": "ButtonsComponent",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "continue": {
+      "type": "string"
+    },
+    "previous": {
+      "type": "string"
+    },
+    "done": {
+      "type": "string"
+    },
+    "save": {
+      "type": "string"
+    },
+    "saveAndExit": {
+      "type": "string"
+    }
+  }
+}

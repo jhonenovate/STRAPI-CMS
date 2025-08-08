@@ -393,6 +393,51 @@ export interface ApiCmsComponentCmsComponent extends Struct.SingleTypeSchema {
     loginComponent: Schema.Attribute.Component<'auth.login-texts', false>;
     mapComponent: Schema.Attribute.Component<'maps.map-component', false>;
     publishedAt: Schema.Attribute.DateTime;
+    tableAssetComponent: Schema.Attribute.Component<
+      'maps.table-asset-component',
+      false
+    >;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiDcaTypeDcaType extends Struct.SingleTypeSchema {
+  collectionName: 'dca_types';
+  info: {
+    description: '';
+    displayName: 'DcaType';
+    pluralName: 'dca-types';
+    singularName: 'dca-type';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    addWellDcaComponent: Schema.Attribute.Component<
+      'dca.add-well-dca-component',
+      false
+    >;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    dashboardDcaComponent: Schema.Attribute.Component<
+      'dca.dashboard-dca-component',
+      false
+    >;
+    dcaComponent: Schema.Attribute.Component<'dca.dca-component', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::dca-type.dca-type'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    stepMenuWellDcaComponent: Schema.Attribute.Component<
+      'dca.step-menu-well-dca-component',
+      false
+    >;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -459,6 +504,7 @@ export interface ApiLoginTypeLoginType extends Struct.SingleTypeSchema {
 export interface ApiMapTypeMapType extends Struct.SingleTypeSchema {
   collectionName: 'map_types';
   info: {
+    description: '';
     displayName: 'MapType';
     pluralName: 'map-types';
     singularName: 'map-type';
@@ -478,6 +524,14 @@ export interface ApiMapTypeMapType extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     mapComponent: Schema.Attribute.Component<'maps.map-component', false>;
     publishedAt: Schema.Attribute.DateTime;
+    tableAssetComponent: Schema.Attribute.Component<
+      'maps.table-asset-component',
+      false
+    >;
+    tableMapComponent: Schema.Attribute.Component<
+      'maps.table-map-component',
+      false
+    >;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -994,6 +1048,7 @@ declare module '@strapi/strapi' {
       'admin::transfer-token-permission': AdminTransferTokenPermission;
       'admin::user': AdminUser;
       'api::cms-component.cms-component': ApiCmsComponentCmsComponent;
+      'api::dca-type.dca-type': ApiDcaTypeDcaType;
       'api::general-text.general-text': ApiGeneralTextGeneralText;
       'api::login-type.login-type': ApiLoginTypeLoginType;
       'api::map-type.map-type': ApiMapTypeMapType;

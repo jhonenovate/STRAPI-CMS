@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_dca_step_menu_well_dca_components",
+  "info": {
+    "displayName": "stepMenuWellDcaComponent",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "stepsComponent": {
+      "displayName": "StepsComponent",
+      "type": "component",
+      "repeatable": true,
+      "component": "dca.steps-component"
+    },
+    "buttonsComponent": {
+      "displayName": "ButtonsComponent",
+      "type": "component",
+      "repeatable": false,
+      "component": "dca.buttons-component"
+    }
+  }
+}

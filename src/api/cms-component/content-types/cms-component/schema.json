@@ -20,6 +20,12 @@
       "type": "component",
       "repeatable": false,
       "component": "maps.map-component"
+    },
+    "tableAssetComponent": {
+      "displayName": "TableAssetComponent",
+      "type": "component",
+      "repeatable": false,
+      "component": "maps.table-asset-component"
     }
   }
 }

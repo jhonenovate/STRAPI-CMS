@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_dca_dashboard_dca_components",
+  "info": {
+    "displayName": "DashboardDcaComponent"
+  },
+  "options": {},
+  "attributes": {
+    "prueba": {
+      "type": "string"
+    }
+  }
+}

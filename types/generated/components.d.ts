@@ -22,6 +22,79 @@ export interface AuthLoginTexts extends Struct.ComponentSchema {
   };
 }
 
+export interface DcaAddWellDcaComponent extends Struct.ComponentSchema {
+  collectionName: 'components_dca_add_well_dca_components';
+  info: {
+    displayName: 'AddWellDcaComponent';
+  };
+  attributes: {
+    prueba: Schema.Attribute.String;
+  };
+}
+
+export interface DcaButtonsComponent extends Struct.ComponentSchema {
+  collectionName: 'components_dca_buttons_components';
+  info: {
+    description: '';
+    displayName: 'ButtonsComponent';
+  };
+  attributes: {
+    continue: Schema.Attribute.String;
+    done: Schema.Attribute.String;
+    previous: Schema.Attribute.String;
+    save: Schema.Attribute.String;
+    saveAndExit: Schema.Attribute.String;
+  };
+}
+
+export interface DcaDashboardDcaComponent extends Struct.ComponentSchema {
+  collectionName: 'components_dca_dashboard_dca_components';
+  info: {
+    displayName: 'DashboardDcaComponent';
+  };
+  attributes: {
+    prueba: Schema.Attribute.String;
+  };
+}
+
+export interface DcaDcaComponent extends Struct.ComponentSchema {
+  collectionName: 'components_dca_dca_components';
+  info: {
+    displayName: 'DcaComponent';
+  };
+  attributes: {};
+}
+
+export interface DcaStepMenuWellDcaComponent extends Struct.ComponentSchema {
+  collectionName: 'components_dca_step_menu_well_dca_components';
+  info: {
+    description: '';
+    displayName: 'stepMenuWellDcaComponent';
+  };
+  attributes: {
+    buttonsComponent: Schema.Attribute.Component<
+      'dca.buttons-component',
+      false
+    >;
+    stepsComponent: Schema.Attribute.Component<'dca.steps-component', true>;
+  };
+}
+
+export interface DcaStepsComponent extends Struct.ComponentSchema {
+  collectionName: 'components_dca_steps_components';
+  info: {
+    description: '';
+    displayName: 'StepsComponent';
+  };
+  attributes: {
+    description: Schema.Attribute.String;
+    key: Schema.Attribute.Enumeration<
+      ['step0', 'step1', 'step2', 'step3', 'step4']
+    >;
+    title: Schema.Attribute.String;
+  };
+}
+
 export interface MapsMapComponent extends Struct.ComponentSchema {
   collectionName: 'components_maps_map_components';
   info: {
@@ -59,11 +132,59 @@ export interface MapsMapComponent extends Struct.ComponentSchema {
   };
 }
 
+export interface MapsTableAssetComponent extends Struct.ComponentSchema {
+  collectionName: 'components_maps_table_asset_components';
+  info: {
+    displayName: 'TableAssetComponent';
+  };
+  attributes: {
+    labelAssetName: Schema.Attribute.String;
+    labelCounty: Schema.Attribute.String;
+    labelDevices: Schema.Attribute.String;
+    labelFiled: Schema.Attribute.String;
+    labelLatitude: Schema.Attribute.String;
+    labelLongitude: Schema.Attribute.String;
+    labelRegion: Schema.Attribute.String;
+    labelSelectWell: Schema.Attribute.String;
+    textLoadingData: Schema.Attribute.String;
+    tooltipDevices: Schema.Attribute.String;
+  };
+}
+
+export interface MapsTableMapComponent extends Struct.ComponentSchema {
+  collectionName: 'components_maps_table_map_components';
+  info: {
+    displayName: 'tableMapComponent';
+  };
+  attributes: {
+    labelAlarms: Schema.Attribute.String;
+    labelCounty: Schema.Attribute.String;
+    labelFiled: Schema.Attribute.String;
+    labelFluidType: Schema.Attribute.String;
+    labelLatitude: Schema.Attribute.String;
+    labelLongitude: Schema.Attribute.String;
+    labelRegion: Schema.Attribute.String;
+    labelSelectWell: Schema.Attribute.String;
+    labelTypeProcess: Schema.Attribute.String;
+    labelWellName: Schema.Attribute.String;
+    textLoadingData: Schema.Attribute.String;
+    tooltipActiveAlerts: Schema.Attribute.String;
+  };
+}
+
 declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
       'auth.login-texts': AuthLoginTexts;
+      'dca.add-well-dca-component': DcaAddWellDcaComponent;
+      'dca.buttons-component': DcaButtonsComponent;
+      'dca.dashboard-dca-component': DcaDashboardDcaComponent;
+      'dca.dca-component': DcaDcaComponent;
+      'dca.step-menu-well-dca-component': DcaStepMenuWellDcaComponent;
+      'dca.steps-component': DcaStepsComponent;
       'maps.map-component': MapsMapComponent;
+      'maps.table-asset-component': MapsTableAssetComponent;
+      'maps.table-map-component': MapsTableMapComponent;
     }
   }
 }

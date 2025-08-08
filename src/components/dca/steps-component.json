@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_dca_steps_components",
+  "info": {
+    "displayName": "StepsComponent",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "key": {
+      "type": "enumeration",
+      "enum": [
+        "step0",
+        "step1",
+        "step2",
+        "step3",
+        "step4"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  }
+}

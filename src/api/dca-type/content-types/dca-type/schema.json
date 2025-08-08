@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "dca_types",
+  "info": {
+    "singularName": "dca-type",
+    "pluralName": "dca-types",
+    "displayName": "DcaType",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "stepMenuWellDcaComponent": {
+      "type": "component",
+      "repeatable": false,
+      "component": "dca.step-menu-well-dca-component"
+    },
+    "addWellDcaComponent": {
+      "type": "component",
+      "repeatable": false,
+      "component": "dca.add-well-dca-component"
+    },
+    "dashboardDcaComponent": {
+      "type": "component",
+      "repeatable": false,
+      "component": "dca.dashboard-dca-component"
+    },
+    "dcaComponent": {
+      "type": "component",
+      "repeatable": false,
+      "component": "dca.dca-component"
+    }
+  }
+}

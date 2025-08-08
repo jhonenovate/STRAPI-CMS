@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_dca_add_well_dca_components",
+  "info": {
+    "displayName": "AddWellDcaComponent"
+  },
+  "options": {},
+  "attributes": {
+    "prueba": {
+      "type": "string"
+    }
+  }
+}
